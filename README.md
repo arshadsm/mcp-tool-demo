@@ -65,7 +65,7 @@ LLM / AI Agent
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/arshadshaikk/mcp-tool-demo
+git clone https://github.com/arshadsm/mcp-tool-demo
 cd mcp-tool-demo
 
 pip install -r requirements.txt
